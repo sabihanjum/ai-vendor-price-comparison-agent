@@ -1,0 +1,166 @@
+[
+  {
+    "jobId": "0a96fe3c-a8c2-40ea-a31f-7badb4febbbe",
+    "runId": "eac25fdf-d3c8-4fae-9064-4073eddcdfe3",
+    "status": "COMPLETED",
+    "createdAt": "2026-03-08 11:37:37",
+    "finishedAt": "2026-03-08 11:39:12.000000",
+    "input": {
+      "url": "https://www.bestbuy.com"
+    },
+    "output": {
+      "source": "BestBuy.com",
+      "search_query": "wireless mouse",
+      "top_5_products": [
+        {
+          "price": "$79.99",
+          "product_url": "https://www.bestbuy.com/product/steelseries-aerox-3-super-light-honeycomb-wireless-rgb-optical-gaming-mouse-wireless-onyx/J3GTVPQZT5/sku/6485246",
+          "availability": "In Stock (Pick up Thu, Mar 12; Get it tomorrow • FREE)",
+          "product_name": "SteelSeries - Aerox 3 Super Light Honeycomb Wireless RGB Optical Gaming Mouse - Wireless - Onyx",
+          "product_rating": "4.6 out of 5 stars (995 reviews)"
+        },
+        {
+          "price": "$26.99",
+          "product_url": "https://www.bestbuy.com/product/logitech-g305-lightspeed-wireless-optical-6-programmable-button-gaming-mouse-with-12000-dpi-hero-sensor-wireless-black/J7H7ZY2ZGT",
+          "availability": "In Stock (Pick up today; Get it by Thu, Mar 12 • $5.49)",
+          "product_name": "Logitech - G305 LIGHTSPEED Wireless Optical 6 Programmable Button Gaming Mouse with 12,000 DPI HERO Sensor - Wireless - Black",
+          "product_rating": "4.7 out of 5 stars (4,130 reviews)"
+        },
+        {
+          "price": "$17.99",
+          "product_url": "https://www.bestbuy.com/product/logitech-m325s-wireless-optical-compact-ambidextrous-mouse-wireless-lilac/J7H7ZYGVRR",
+          "availability": "In Stock (Pick up today; Get it by Thu, Mar 12 • FREE)",
+          "product_name": "Logitech - M325s Wireless Optical Compact Ambidextrous Mouse - Wireless - Lilac",
+          "product_rating": "4.8 out of 5 stars (6,870 reviews)"
+        },
+        {
+          "price": "$89.99",
+          "product_url": "https://www.bestbuy.com/product/microsoft-surface-arc-bluetooth-bluetrack-ambidextrous-mouse-for-pc-wireless-violet/JJGXPXHWTV/sku/6625053",
+          "availability": "In Stock (Pick up today; Get it tomorrow • FREE)",
+          "product_name": "Microsoft - Surface Arc Bluetooth BlueTrack Ambidextrous Mouse for PC - Wireless - Violet",
+          "product_rating": "4.6 out of 5 stars (4,468 reviews)"
+        },
+        {
+          "price": "$29.99",
+          "product_url": "https://www.bestbuy.com/product/logitech-signature-m550-l-full-size-wireless-bluetooth-optical-ambidextrous-mouse-with-silent-clicks-wireless-graphite/J7H7ZY8XRY",
+          "availability": "In Stock (Pick up today; Get it by Thu, Mar 12 • FREE)",
+          "product_name": "Logitech - Signature M550 L Full Size Wireless Bluetooth Optical Ambidextrous Mouse with Silent Clicks - Wireless - Graphite",
+          "product_rating": "4.8 out of 5 stars (368 reviews)"
+        }
+      ],
+      "cheapest_option": {
+        "price": "$12.99",
+        "product_url": "https://www.bestbuy.com/product/logitech-m196-lightweight-bluetooth-wireless-optical-mouse-compact-3-button-ambidextrous-mouse-with-smooth-tracking-wireless-rose/J7H7ZYG4J3",
+        "product_name": "Logitech - M196 Lightweight Bluetooth Wireless Optical Mouse Compact 3-Button Ambidextrous Mouse with Smooth Tracking - Wireless - Rose"
+      }
+    }
+  },
+  {
+    "jobId": "0ec18485-4eca-4138-9433-7ff435b06ba3",
+    "runId": "25afc40c-57ab-4089-b360-78c5d703fbc9",
+    "status": "COMPLETED",
+    "createdAt": "2026-03-08 11:37:37",
+    "finishedAt": "2026-03-08 11:40:26.000000",
+    "input": {
+      "url": "https://www.amazon.com"
+    },
+    "output": {
+      "search_results": [
+        {
+          "price": "$12.99",
+          "product_url": "https://www.amazon.com/Logitech-Wireless-Mouse-M185-Swift/dp/B004YAVF8I/ref=sr_1_1",
+          "availability": "FREE delivery Fri, Mar 13 on $35 of items shipped by Amazon. Or fastest delivery Tomorrow, Mar 9",
+          "product_name": "Logitech M185 Wireless Mouse, 2.4GHz with USB Mini Receiver, 12-Month Battery Life, 1000 DPI Optical Tracking, Ambidextrous PC/Mac/Laptop - Swift Grey",
+          "product_rating": "4.5 out of 5 stars (35.7K)"
+        },
+        {
+          "price": "$27.99",
+          "product_url": "https://www.amazon.com/Logitech-Wireless-Computer-Unifying-Receiver/dp/B087Z5WDJ2/ref=sr_1_2",
+          "availability": "FREE delivery Fri, Mar 13 on $35 of items shipped by Amazon. Or fastest delivery Tomorrow, Mar 9",
+          "product_name": "Logitech M510 Wireless Mouse, 2.4 GHz with USB Unifying Receiver, 1000 DPI Laser-Grade Tracking, 7-Buttons, 24-Months Battery Life, PC/Mac/Laptop - Graphite",
+          "product_rating": "4.6 out of 5 stars (34.5K)"
+        },
+        {
+          "price": "$26.99",
+          "product_url": "https://www.amazon.com/Logitech-LIGHTSPEED-Wireless-Gaming-Mouse/dp/B07CMS5Q6P/ref=sr_1_3",
+          "availability": "FREE delivery Fri, Mar 13 on $35 of items shipped by Amazon. Or fastest delivery Tomorrow, Mar 9",
+          "product_name": "Logitech G305 Lightspeed Wireless Gaming Mouse, Hero Sensor, 12,000 DPI, Lightweight, 6 Programmable Buttons, 250h Battery, On-Board Memory, Compatible with PC, Mac - Black",
+          "product_rating": "4.6 out of 5 stars (37.4K)"
+        },
+        {
+          "price": "$8.48",
+          "product_url": "https://www.amazon.com/TeckNet-Ergonomic-Wireless-Chromebook-Adjustment/dp/B015NBTAOW/ref=sr_1_4",
+          "availability": "FREE delivery Fri, Mar 13 on $35 of items shipped by Amazon. Or fastest delivery Tomorrow, Mar 9",
+          "product_name": "TECKNET Wireless Mouse, 2.4G Ergonomic Optical Mouse, Computer Mouse for Laptop, PC, Computer, Chromebook, Notebook, 6 Buttons, 24 Months Battery Life, 2600 DPI, 5 Adjustment Levels - Purple",
+          "product_rating": "4.5 out of 5 stars (76.3K)"
+        },
+        {
+          "price": "$5.99",
+          "product_url": "https://www.amazon.com/Wireless-Bluetooth-Rechargeable-Ultra-thin-Receiver/dp/B0DKFGJDCN/ref=sr_1_5",
+          "availability": "FREE delivery Fri, Mar 13 on $35 of items shipped by Amazon. Or fastest delivery Tomorrow, Mar 9",
+          "product_name": "Wireless Bluetooth Mouse, Rechargeable, LED, Silent, Ultra-thin Design (Bluetooth 5.2 and 2.4GHz USB Receiver) | Portable Computer Mouse for Laptops, iPads, MacBooks and Apple Devices (Black)",
+          "product_rating": "4.3 out of 5 stars (2.7K)"
+        }
+      ],
+      "cheapest_option": {
+        "url": "https://www.amazon.com/Wireless-Bluetooth-Rechargeable-Ultra-thin-Receiver/dp/B0DKFGJDCN/ref=sr_1_5",
+        "price": "$5.99",
+        "product_name": "Wireless Bluetooth Mouse, Rechargeable, LED, Silent, Ultra-thin Design (Bluetooth 5.2 and 2.4GHz USB Receiver) | Portable Computer Mouse for Laptops, iPads, MacBooks and Apple Devices (Black)"
+      }
+    }
+  },
+  {
+    "jobId": "6e91f939-e4af-4722-a483-797d5fff9326",
+    "runId": "8c33db43-097b-4d7b-96da-87d0987cabde",
+    "status": "COMPLETED",
+    "createdAt": "2026-03-08 11:37:37",
+    "finishedAt": "2026-03-08 11:40:48.000000",
+    "input": {
+      "url": "https://www.walmart.com"
+    },
+    "output": {
+      "search_results": [
+        {
+          "price": "$8.88",
+          "product_url": "https://www.walmart.com/ip/onn-Wireless-5-button-Mouse-1600-DPI/761119880?classType=VARIANT&from=/search",
+          "availability": "Delivery as soon as 3pm, Shipping arrives today, Pickup as soon as 3pm",
+          "product_name": "onn Wireless 5-button Mouse, 1600 DPI, 2.4 GHz USB-A Dongle, Gray",
+          "product_rating": "4.3 out of 5 Stars (2503 reviews)"
+        },
+        {
+          "price": "$9.99",
+          "product_url": "https://www.walmart.com/ip/Logitech-Silent-Wireless-Mouse-Black/13802306327?classType=VARIANT&athbdg=L1103&from=/search",
+          "availability": "Shipping arrives Wed, Mar 11",
+          "product_name": "Logitech Silent Wireless Mouse, Black, Walmart Exclusive",
+          "product_rating": "4.5 out of 5 Stars (3651 reviews)"
+        },
+        {
+          "price": "$12.99",
+          "product_url": "https://www.walmart.com/ip/Logitech-Silent-Wireless-Mouse-2-4-GHz-with-USB-Receiver-1000-DPI-Optical-Tracking-Black/484306986?classType=VARIANT&from=/search",
+          "availability": "Free shipping, arrives in 3+ days",
+          "product_name": "Logitech Silent Wireless Mouse, 2.4 GHz with USB Receiver, 1000 DPI Optical Tracking, Black, Walmart Exclusive",
+          "product_rating": "4.5 out of 5 Stars (3341 reviews)"
+        },
+        {
+          "price": "$14.88",
+          "product_url": "https://www.walmart.com/ip/Logitech-Compact-Wireless-Mouse-2-4-GHz-with-USB-Unifying-Receiver-Optical-Tracking-Blue/963332736?classType=VARIANT&athbdg=L1600&from=/search",
+          "availability": "Delivery as soon as 3pm, Shipping arrives today, Pickup as soon as 3pm",
+          "product_name": "Logitech Compact Wireless Mouse, 2.4 GHz with USB Unifying Receiver, Optical Tracking, Blue, Walmart Exclusive",
+          "product_rating": "4.5 out of 5 Stars (4075 reviews)"
+        },
+        {
+          "price": "$15.99",
+          "product_url": "https://www.walmart.com/ip/Wireless-Mouse-Mouse-for-Laptop-Bluetooth-Mouse-Pink/17625168559?classType=VARIANT&athbdg=L1103&from=/search",
+          "availability": "Shipping arrives Wed, Mar 11",
+          "product_name": "Wireless Mouse, Mouse for Laptop, Bluetooth Mouse, Pink",
+          "product_rating": "4.7 out of 5 Stars (457 reviews)"
+        }
+      ],
+      "cheapest_option": {
+        "price": "$8.88",
+        "product_url": "https://www.walmart.com/ip/onn-Wireless-5-button-Mouse-1600-DPI/761119880?classType=VARIANT&from=/search",
+        "product_name": "onn Wireless 5-button Mouse, 1600 DPI, 2.4 GHz USB-A Dongle, Gray"
+      }
+    }
+  }
+]
