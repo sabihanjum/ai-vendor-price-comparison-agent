@@ -1,0 +1,10 @@
+Search for "wireless mouse" on each website.
+
+Extract:
+- Product name
+- Price
+- Rating
+- Availability
+- Product URL
+
+Return top 5 results and identify the cheapest product.
